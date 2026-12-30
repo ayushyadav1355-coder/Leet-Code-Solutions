@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0835-image-overlap) |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -143,6 +144,7 @@
 | [0292-nim-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0292-nim-game) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0836-rectangle-overlap](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0836-rectangle-overlap) |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -166,12 +168,14 @@
 | ------- |
 | [0292-nim-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0292-nim-game) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0292-nim-game) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Nim Game
@@ -188,6 +192,7 @@
 | [0115-distinct-subsequences](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0115-distinct-subsequences) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0940-distinct-subsequences-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0940-distinct-subsequences-ii) |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -204,6 +209,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3903-smallest-stable-index-i](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3903-smallest-stable-index-i) |
@@ -285,6 +291,7 @@
 ## Zero-Sum Game
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 ## Graph Theory
 |  |
