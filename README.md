@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0835-image-overlap) |
+| [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -133,6 +134,7 @@
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0836-rectangle-overlap](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3524-find-x-value-of-array-i](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3524-find-x-value-of-array-i) |
@@ -152,11 +154,13 @@
 | ------- |
 | [0292-nim-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0292-nim-game) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0292-nim-game) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Nim Game
 |  |
@@ -172,6 +176,7 @@
 | [0115-distinct-subsequences](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0115-distinct-subsequences) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0940-distinct-subsequences-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0940-distinct-subsequences-ii) |
+| [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -262,4 +267,8 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 <!---LeetCode Topics End-->
