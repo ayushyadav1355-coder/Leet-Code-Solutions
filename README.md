@@ -78,6 +78,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -234,6 +235,7 @@
 | ------- |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -304,6 +306,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
