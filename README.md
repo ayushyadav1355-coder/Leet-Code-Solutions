@@ -66,6 +66,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -109,6 +110,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Linked List
@@ -143,6 +145,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -250,6 +253,7 @@
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1096-brace-expansion-ii) |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Stack
 |  |
 | ------- |
@@ -282,4 +286,8 @@
 |  |
 | ------- |
 | [3310-remove-methods-from-project](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3310-remove-methods-from-project) |
+## Number Theory
+|  |
+| ------- |
+| [3348-smallest-divisible-digit-product-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 <!---LeetCode Topics End-->
