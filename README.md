@@ -6,6 +6,7 @@
 | ------- |
 | [0835-image-overlap](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0835-image-overlap) |
 | [1140-stone-game-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1140-stone-game-ii) |
+| [1254-number-of-closed-islands](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1406-stone-game-iii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -100,6 +101,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1254-number-of-closed-islands](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Sorting
 |  |
@@ -137,12 +139,14 @@
 | [0199-binary-tree-right-side-view](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0301-remove-invalid-parentheses](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1096-brace-expansion-ii) |
+| [1254-number-of-closed-islands](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1254-number-of-closed-islands) |
 | [3310-remove-methods-from-project](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0835-image-overlap) |
+| [1254-number-of-closed-islands](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3665-twisted-mirror-path-count](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3665-twisted-mirror-path-count) |
@@ -237,6 +241,7 @@
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/0199-binary-tree-right-side-view) |
+| [1254-number-of-closed-islands](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/ayushyadav1355-coder/Leet-Code-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
